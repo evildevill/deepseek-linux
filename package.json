@@ -31,7 +31,7 @@
   },
   "devDependencies": {
     "electron": "^40.2.1",
-    "electron-builder": "^26.7.0",
+    "electron-builder": "^26.15.3",
     "eslint": "^9.15.0",
     "prettier": "^3.4.2"
   },
